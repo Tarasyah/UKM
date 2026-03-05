@@ -42,8 +42,8 @@ export default function QuizComponent() {
     if (isCompleted) {
         return (
             <div className="flex flex-col items-center justify-center text-center p-8 gap-4">
-                <Loader className="h-16 w-16 text-primary animate-spin" />
-                <h2 className="text-xl sm:text-2xl font-semibold font-headline">Kuis Selesai!</h2>
+                <Loader className="h-12 w-12 text-primary animate-spin" />
+                <h2 className="text-lg sm:text-xl font-semibold font-headline">Kuis Selesai!</h2>
                 <p className="text-base sm:text-lg text-muted-foreground">Menganalisis jawabanmu...</p>
             </div>
         );
@@ -53,8 +53,8 @@ export default function QuizComponent() {
     return (
         <>
             <CardHeader>
-                <CardDescription className="text-sm sm:text-base">Pertanyaan {currentQuestion.id} dari {questions.length}</CardDescription>
-                <CardTitle className="text-xl sm:text-2xl font-headline">{currentQuestion.text}</CardTitle>
+                <CardDescription className="text-sm">Pertanyaan {currentQuestion.id} dari {questions.length}</CardDescription>
+                <CardTitle className="text-lg sm:text-xl font-headline">{currentQuestion.text}</CardTitle>
             </CardHeader>
             <CardContent>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -63,7 +63,7 @@ export default function QuizComponent() {
                             key={index}
                             variant="outline"
                             size="lg"
-                            className="h-auto py-3 sm:py-4 text-sm sm:text-base justify-start text-left whitespace-normal hover:bg-primary/10 hover:border-primary transition-all duration-200"
+                            className="h-auto py-3 sm:py-4 text-sm sm:text-base justify-start text-left whitespace-normal hover:bg-primary/10 hover:border-primary transition-all duration-200 text-foreground hover:text-foreground"
                             onClick={() => handleAnswer(option.tags)}
                         >
                             {option.text}
@@ -80,7 +80,7 @@ export default function QuizComponent() {
   return (
     <div className="w-full max-w-4xl space-y-8">
       <div className="space-y-2">
-        <Progress value={isCompleted ? 100 : progressValue} className="w-full h-3" />
+        <Progress value={isCompleted ? 100 : progressValue} className="w-full h-2" />
       </div>
       <Card 
         className={cn(
