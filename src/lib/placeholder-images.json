@@ -2,45 +2,45 @@
   "placeholderImages": [
     {
       "id": "landing-hero",
-      "description": "A vibrant group of university students collaborating and having fun on a sunny campus.",
+      "description": "Sekelompok mahasiswa yang bersemangat berkolaborasi dan bersenang-senang di kampus yang cerah.",
       "imageUrl": "https://picsum.photos/seed/101/1200/800",
-      "imageHint": "students campus"
+      "imageHint": "mahasiswa kampus"
     },
     {
       "id": "org-bem-dpm",
-      "description": "Students in a formal meeting, discussing and planning.",
+      "description": "Mahasiswa dalam pertemuan formal, berdiskusi dan membuat perencanaan.",
       "imageUrl": "https://picsum.photos/seed/102/600/400",
-      "imageHint": "student meeting"
+      "imageHint": "rapat mahasiswa"
     },
     {
       "id": "org-pencinta-alam",
-      "description": "A group of hikers on a mountain summit with a beautiful view.",
+      "description": "Sekelompok pendaki di puncak gunung dengan pemandangan yang indah.",
       "imageUrl": "https://picsum.photos/seed/103/600/400",
-      "imageHint": "mountain hiking"
+      "imageHint": "mendaki gunung"
     },
     {
       "id": "org-futsal",
-      "description": "Action shot of a fast-paced futsal game indoors.",
+      "description": "Potret aksi dari pertandingan futsal dalam ruangan yang serba cepat.",
       "imageUrl": "https://picsum.photos/seed/104/600/400",
-      "imageHint": "futsal game"
+      "imageHint": "pertandingan futsal"
     },
     {
       "id": "org-kesenian",
-      "description": "A stage with musical instruments and colorful lights.",
+      "description": "Panggung dengan alat musik dan lampu warna-warni.",
       "imageUrl": "https://picsum.photos/seed/105/600/400",
-      "imageHint": "art performance"
+      "imageHint": "pertunjukan seni"
     },
     {
       "id": "org-rohis",
-      "description": "People sitting in a circle, reading and discussing in a calm, spiritual setting.",
+      "description": "Orang-orang duduk melingkar, membaca dan berdiskusi dalam suasana yang tenang dan spiritual.",
       "imageUrl": "https://picsum.photos/seed/106/600/400",
-      "imageHint": "community prayer"
+      "imageHint": "komunitas berdoa"
     },
     {
       "id": "org-rokris",
-      "description": "A group of young people singing together with joy.",
+      "description": "Sekelompok anak muda bernyanyi bersama dengan gembira.",
       "imageUrl": "https://picsum.photos/seed/107/600/400",
-      "imageHint": "choir singing"
+      "imageHint": "paduan suara"
     }
   ]
 }

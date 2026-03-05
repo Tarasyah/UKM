@@ -33,7 +33,7 @@ export default function QuizComponent() {
         const finalTags = [...userTags, ...tags];
         setTimeout(() => {
            router.push(`/results?tags=${finalTags.join(',')}`);
-        }, 1200);
+        }, 500);
       }
       setIsAnimating(false);
     }, 500);
@@ -44,8 +44,8 @@ export default function QuizComponent() {
         return (
             <div className="flex flex-col items-center justify-center text-center p-8 gap-4">
                 <CheckCircle className="h-16 w-16 text-green-500 animate-pulse" />
-                <h2 className="text-2xl font-semibold font-headline">Quiz Completed!</h2>
-                <p className="text-muted-foreground">Calculating your results...</p>
+                <h2 className="text-2xl font-semibold font-headline">Kuis Selesai!</h2>
+                <p className="text-muted-foreground">Sedang menghitung hasilmu...</p>
             </div>
         );
     }
@@ -54,7 +54,7 @@ export default function QuizComponent() {
     return (
         <>
             <CardHeader>
-                <CardDescription>Question {currentQuestion.id} of {questions.length}</CardDescription>
+                <CardDescription>Pertanyaan {currentQuestion.id} dari {questions.length}</CardDescription>
                 <CardTitle className="text-2xl font-headline">{currentQuestion.text}</CardTitle>
             </CardHeader>
             <CardContent>

@@ -25,15 +25,15 @@ export default function ResultsComponent() {
     return (
       <div className="text-center py-20 max-w-2xl mx-auto">
          <AlertTriangle className="mx-auto h-12 w-12 text-muted-foreground" />
-        <h1 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-5xl font-headline">No Clear Matches Found</h1>
+        <h1 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-5xl font-headline">Tidak Ditemukan Rekomendasi yang Kuat</h1>
         <p className="mt-6 text-base leading-7 text-muted-foreground">
-          Based on your answers, we couldn't find a strong match. Your interests are unique! Try taking the quiz again, perhaps choosing different options to explore more possibilities.
+          Berdasarkan jawabanmu, kami tidak dapat menemukan yang benar-benar cocok. Minatmu unik! Coba ikuti kuis lagi, mungkin dengan memilih opsi yang berbeda untuk menjelajahi lebih banyak kemungkinan.
         </p>
         <div className="mt-10 flex items-center justify-center gap-x-6">
           <Button asChild size="lg">
             <Link href="/quiz">
               <RefreshCw className="mr-2 h-4 w-4" />
-              Retake Quiz
+              Ulangi Kuis
             </Link>
           </Button>
         </div>
@@ -44,10 +44,10 @@ export default function ResultsComponent() {
   return (
     <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
       <div className="text-center">
-        <h2 className="text-base font-semibold text-primary tracking-wide uppercase">Your Results</h2>
-        <p className="mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl font-headline">Here Are Your Top Recommendations</p>
+        <h2 className="text-base font-semibold text-primary tracking-wide uppercase">Hasil Kamu</h2>
+        <p className="mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl font-headline">Ini Rekomendasi Terbaik Untukmu</p>
         <p className="mt-4 max-w-2xl mx-auto text-xl text-muted-foreground">
-          Based on your quiz answers, these organizations seem like a great fit for you!
+          Berdasarkan jawaban kuis-mu, organisasi-organisasi ini sepertinya cocok untukmu!
         </p>
       </div>
 
@@ -67,7 +67,7 @@ export default function ResultsComponent() {
                 <div className="absolute top-0 right-0 m-2">
                   <Badge className="bg-primary text-primary-foreground font-bold">
                     <Award className="w-4 h-4 mr-1" />
-                    Top Match
+                    Paling Cocok
                   </Badge>
                 </div>
               )}
@@ -80,7 +80,7 @@ export default function ResultsComponent() {
               <CardDescription className="pt-2">{rec.description}</CardDescription>
             </CardHeader>
             <CardContent>
-              <h3 className="text-sm font-semibold text-muted-foreground mb-2">Why it's a match:</h3>
+              <h3 className="text-sm font-semibold text-muted-foreground mb-2">Kenapa ini cocok:</h3>
               <div className="flex flex-wrap gap-2">
                 {rec.matchingTags.map(tag => (
                   <Badge key={tag} variant="secondary" className="capitalize">{tag}</Badge>
@@ -94,7 +94,7 @@ export default function ResultsComponent() {
       <div className="mt-16 text-center">
         <Button size="lg" variant="outline" onClick={() => router.push('/')}>
           <RefreshCw className="mr-2 h-4 w-4" />
-          Start Over
+          Mulai Lagi
         </Button>
       </div>
     </div>
