@@ -6,10 +6,10 @@ export default function LandingPage() {
   return (
     <div className="flex flex-col items-center justify-center text-center px-6 py-24 sm:py-32 lg:px-8">
       <div className="mx-auto max-w-2xl">
-        <h2 className="text-4xl font-bold tracking-tight sm:text-6xl font-headline text-gray-900">
+        <h2 className="text-3xl font-bold tracking-tight sm:text-5xl font-headline text-gray-900">
           Temukan <span className="text-primary">Gairahmu</span> di Kampus
         </h2>
-        <p className="mt-6 text-lg leading-8 text-gray-600">
+        <p className="mt-6 text-base leading-7 sm:text-lg sm:leading-8 text-gray-600">
           Bingung milih UKM (Unit Kegiatan Mahasiswa)? Ikuti kuis singkat dan seru ini untuk menemukan organisasi terbaik yang sesuai dengan minat dan kepribadianmu.
         </p>
         <div className="mt-10 flex items-center justify-center gap-x-6">

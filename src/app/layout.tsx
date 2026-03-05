@@ -23,7 +23,7 @@ export default function RootLayout({
         <header className="py-4 px-4 sm:px-6 lg:px-8 bg-background/80 backdrop-blur-sm sticky top-0 z-10 border-b">
           <div className="mx-auto max-w-7xl flex items-center gap-2">
             <Compass className="text-primary h-8 w-8" />
-            <h1 className="text-2xl font-bold text-primary-foreground font-headline tracking-tight">KampusNavigator</h1>
+            <h1 className="text-xl sm:text-2xl font-bold text-primary-foreground font-headline tracking-tight">KampusNavigator</h1>
           </div>
         </header>
         <main className="flex-1">

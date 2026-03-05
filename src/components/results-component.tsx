@@ -23,9 +23,9 @@ export default function ResultsComponent() {
 
   if (recommendations.length === 0) {
     return (
-      <div className="text-center py-20 max-w-2xl mx-auto">
+      <div className="text-center py-12 sm:py-20 px-4 max-w-2xl mx-auto">
          <AlertTriangle className="mx-auto h-12 w-12 text-muted-foreground" />
-        <h1 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-5xl font-headline">Tidak Ditemukan Rekomendasi yang Kuat</h1>
+        <h1 className="mt-4 text-2xl font-bold tracking-tight text-foreground sm:text-4xl font-headline">Tidak Ditemukan Rekomendasi yang Kuat</h1>
         <p className="mt-6 text-base leading-7 text-muted-foreground">
           Berdasarkan jawabanmu, kami tidak dapat menemukan yang benar-benar cocok. Minatmu unik! Coba ikuti kuis lagi, mungkin dengan memilih opsi yang berbeda untuk menjelajahi lebih banyak kemungkinan.
         </p>
@@ -44,9 +44,9 @@ export default function ResultsComponent() {
   return (
     <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
       <div className="text-center">
-        <h2 className="text-base font-semibold text-primary tracking-wide uppercase">Hasil Kamu</h2>
-        <p className="mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl font-headline">Ini Rekomendasi Terbaik Untukmu</p>
-        <p className="mt-4 max-w-2xl mx-auto text-xl text-muted-foreground">
+        <h2 className="text-sm sm:text-base font-semibold text-primary tracking-wide uppercase">Hasil Kamu</h2>
+        <p className="mt-2 text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-foreground font-headline">Ini Rekomendasi Terbaik Untukmu</p>
+        <p className="mt-4 max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-muted-foreground">
           Berdasarkan jawaban kuis-mu, organisasi ini sepertinya paling cocok untukmu!
         </p>
       </div>
@@ -75,12 +75,12 @@ export default function ResultsComponent() {
             <CardHeader className="flex-1">
               <div className="flex items-center gap-3">
                 <rec.Icon className="w-8 h-8 text-primary" />
-                <CardTitle className="text-2xl font-headline">{rec.name}</CardTitle>
+                <CardTitle className="text-xl sm:text-2xl font-headline">{rec.name}</CardTitle>
               </div>
-              <CardDescription className="pt-2">{rec.description}</CardDescription>
+              <CardDescription className="pt-2 text-sm sm:text-base">{rec.description}</CardDescription>
             </CardHeader>
             <CardContent>
-              <h3 className="text-sm font-semibold text-muted-foreground mb-2">Kenapa ini cocok:</h3>
+              <h3 className="text-xs sm:text-sm font-semibold text-muted-foreground mb-2">Kenapa ini cocok:</h3>
               <div className="flex flex-wrap gap-2">
                 {rec.matchingTags.map(tag => (
                   <Badge key={tag} variant="secondary" className="capitalize">{tag}</Badge>
