@@ -47,13 +47,13 @@ export default function ResultsComponent() {
         <h2 className="text-base font-semibold text-primary tracking-wide uppercase">Hasil Kamu</h2>
         <p className="mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl font-headline">Ini Rekomendasi Terbaik Untukmu</p>
         <p className="mt-4 max-w-2xl mx-auto text-xl text-muted-foreground">
-          Berdasarkan jawaban kuis-mu, organisasi-organisasi ini sepertinya cocok untukmu!
+          Berdasarkan jawaban kuis-mu, organisasi ini sepertinya paling cocok untukmu!
         </p>
       </div>
 
-      <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-12 flex justify-center">
         {recommendations.map((rec, index) => (
-          <Card key={rec.id} className="flex flex-col overflow-hidden shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
+          <Card key={rec.id} className="flex flex-col overflow-hidden shadow-lg hover:shadow-primary/20 transition-shadow duration-300 w-full max-w-md">
             <div className="flex-shrink-0 relative">
               <Image 
                 className="h-48 w-full object-cover" 

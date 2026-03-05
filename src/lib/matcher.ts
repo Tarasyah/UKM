@@ -27,5 +27,5 @@ export function getRecommendations(userTags: string[]): Recommendation[] {
     return b.score - a.score;
   });
 
-  return scores.filter(rec => rec.score > 0).slice(0, 3);
+  return scores.filter(rec => rec.score > 0).slice(0, 1);
 }
