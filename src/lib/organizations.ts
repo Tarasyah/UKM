@@ -1,6 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
 import { Landmark, Mountain, Goal, Palette, BookOpen, Heart } from 'lucide-react';
-import { PlaceHolderImages } from './placeholder-images';
 
 export type Organization = {
   id: string;
@@ -8,19 +7,8 @@ export type Organization = {
   description: string;
   Icon: LucideIcon;
   tags: string[];
-  image: {
-    url: string;
-    hint: string;
-  };
+  color: string;
 };
-
-const getImage = (id: string) => {
-  const imageData = PlaceHolderImages.find(img => img.id === id);
-  return {
-    url: imageData?.imageUrl || '',
-    hint: imageData?.imageHint || '',
-  }
-}
 
 export const organizations: Organization[] = [
   {
@@ -29,7 +17,7 @@ export const organizations: Organization[] = [
     description: "Kembangkan kepemimpinan dan keterampilan organisasi dengan terlibat dalam pemerintahan mahasiswa. Wakili suara mahasiswa dan buat dampak nyata pada kehidupan kampus.",
     Icon: Landmark,
     tags: ['leadership', 'governance', 'social', 'advocacy', 'management'],
-    image: getImage('org-bem-dpm'),
+    color: 'emerald',
   },
   {
     id: 'pencinta-alam',
@@ -37,7 +25,7 @@ export const organizations: Organization[] = [
     description: "Jelajahi alam bebas! Jika kamu suka mendaki, berkemah, dan konservasi, ini adalah tempat untukmu. Bergabunglah dengan kami untuk petualangan seru dan kegiatan lingkungan.",
     Icon: Mountain,
     tags: ['outdoor', 'adventure', 'nature', 'environment', 'teamwork'],
-    image: getImage('org-pencinta-alam'),
+    color: 'amber',
   },
   {
     id: 'futsal',
@@ -45,7 +33,7 @@ export const organizations: Organization[] = [
     description: "Bergabunglah dengan permainan tercepat di kampus! Baik kamu pemain berpengalaman atau pemula, klub futsal kami mengutamakan kerja tim, keterampilan, dan bersenang-senang di lapangan.",
     Icon: Goal,
     tags: ['sports', 'teamwork', 'fitness', 'competition', 'social'],
-    image: getImage('org-futsal'),
+    color: 'rose',
   },
   {
     id: 'kesenian',
@@ -53,7 +41,7 @@ export const organizations: Organization[] = [
     description: "Bebaskan kreativitasmu! Dari musik dan tari hingga teater dan seni rupa, Klub Kesenian adalah komunitas yang dinamis bagi semua pikiran kreatif untuk mengekspresikan diri.",
     Icon: Palette,
     tags: ['art', 'creativity', 'performance', 'music', 'culture'],
-    image: getImage('org-kesenian'),
+    color: 'violet',
   },
   {
     id: 'rohis',
@@ -61,7 +49,7 @@ export const organizations: Organization[] = [
     description: "Perdalam imanmu dan terhubung dengan komunitas yang suportif. Rohis menawarkan kajian keagamaan, kegiatan sosial, dan ruang yang damai untuk pertumbuhan spiritual.",
     Icon: BookOpen,
     tags: ['religious', 'spirituality', 'community', 'islamic', 'social'],
-    image: getImage('org-rohis'),
+    color: 'sky',
   },
   {
     id: 'rokris',
@@ -69,6 +57,6 @@ export const organizations: Organization[] = [
     description: "Perkuat perjalanan spiritualmu dalam persekutuan Kristen yang hangat dan ramah. Bergabunglah dengan kami untuk ibadah, pendalaman Alkitab, dan acara penjangkauan masyarakat.",
     Icon: Heart,
     tags: ['religious', 'spirituality', 'community', 'christian', 'social'],
-    image: getImage('org-rokris'),
+    color: 'lime',
   },
 ];
