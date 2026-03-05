@@ -1,13 +1,13 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useCallback } from 'react';
 import { useRouter } from 'next/navigation';
 import { questions, type Question } from '@/lib/questions';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
 import { cn } from '@/lib/utils';
-import { CheckCircle } from 'lucide-react';
+import { Loader } from 'lucide-react';
 
 export default function QuizComponent() {
   const router = useRouter();
@@ -19,33 +19,32 @@ export default function QuizComponent() {
   const currentQuestion: Question | undefined = questions[currentQuestionIndex];
   const progressValue = (currentQuestionIndex / questions.length) * 100;
 
-  const handleAnswer = (tags: string[]) => {
+  const handleAnswer = useCallback((tags: string[]) => {
     if (isAnimating) return;
 
-    setIsAnimating(true);
     setUserTags(prevTags => [...prevTags, ...tags]);
 
-    setTimeout(() => {
-      if (currentQuestionIndex < questions.length - 1) {
+    if (currentQuestionIndex < questions.length - 1) {
+      setIsAnimating(true);
+      setTimeout(() => {
         setCurrentQuestionIndex(prevIndex => prevIndex + 1);
-      } else {
-        setIsCompleted(true);
-        const finalTags = [...userTags, ...tags];
-        setTimeout(() => {
-           router.push(`/results?tags=${finalTags.join(',')}`);
-        }, 500);
-      }
-      setIsAnimating(false);
-    }, 500);
-  };
+        setIsAnimating(false);
+      }, 300);
+    } else {
+      setIsCompleted(true);
+      const finalTags = [...userTags, ...tags];
+       // No timeout, navigate directly for faster results
+       router.push(`/results?tags=${finalTags.join(',')}`);
+    }
+  }, [isAnimating, currentQuestionIndex, router, userTags]);
   
   const cardContent = useMemo(() => {
     if (isCompleted) {
         return (
             <div className="flex flex-col items-center justify-center text-center p-8 gap-4">
-                <CheckCircle className="h-16 w-16 text-green-500 animate-pulse" />
+                <Loader className="h-16 w-16 text-primary animate-spin" />
                 <h2 className="text-2xl font-semibold font-headline">Kuis Selesai!</h2>
-                <p className="text-muted-foreground">Sedang menghitung hasilmu...</p>
+                <p className="text-muted-foreground">Menganalisis jawabanmu...</p>
             </div>
         );
     }
@@ -64,7 +63,7 @@ export default function QuizComponent() {
                             key={index}
                             variant="outline"
                             size="lg"
-                            className="h-auto py-4 justify-start text-left whitespace-normal hover:bg-primary/10 hover:border-primary transition-all duration-300"
+                            className="h-auto py-4 justify-start text-left whitespace-normal hover:bg-primary/10 hover:border-primary hover:text-foreground transition-all duration-200"
                             onClick={() => handleAnswer(option.tags)}
                         >
                             {option.text}
@@ -85,11 +84,9 @@ export default function QuizComponent() {
       </div>
       <Card 
         className={cn(
-          'w-full shadow-2xl shadow-primary/10 transition-all duration-500 transform',
-          isAnimating ? 'opacity-0 scale-95' : 'opacity-100 scale-100',
-          'data-[completed=true]:animate-pulse'
+          'w-full bg-card/80 backdrop-blur-sm border-border/60 shadow-lg shadow-primary/5 transition-all duration-300 transform',
+          isAnimating ? 'opacity-0 scale-95' : 'opacity-100 scale-100'
         )}
-        data-completed={isCompleted}
       >
         {cardContent}
       </Card>
