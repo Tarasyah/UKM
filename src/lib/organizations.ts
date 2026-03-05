@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { Landmark, Mountain, Football, Palette, BookOpen, Heart } from 'lucide-react';
+import { Landmark, Mountain, Goal, Palette, BookOpen, Heart } from 'lucide-react';
 import { PlaceHolderImages } from './placeholder-images';
 
 export type Organization = {
@@ -43,7 +43,7 @@ export const organizations: Organization[] = [
     id: 'futsal',
     name: 'Klub Futsal',
     description: "Bergabunglah dengan permainan tercepat di kampus! Baik kamu pemain berpengalaman atau pemula, klub futsal kami mengutamakan kerja tim, keterampilan, dan bersenang-senang di lapangan.",
-    Icon: Football,
+    Icon: Goal,
     tags: ['sports', 'teamwork', 'fitness', 'competition', 'social'],
     image: getImage('org-futsal'),
   },
