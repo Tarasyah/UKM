@@ -3,7 +3,7 @@ import './globals.css';
 import { Compass } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'KampusNavigator',
+  title: 'Ruang Bakat',
   description: 'Temukan organisasi mahasiswa yang cocok untukmu',
 };
 
@@ -17,13 +17,13 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
       </head>
-      <body className="font-body antialiased flex flex-col min-h-screen">
+      <body className="font-body antialiased flex flex-col min-h-screen bg-background">
         <header className="py-4 px-4 sm:px-6 lg:px-8 bg-background/80 backdrop-blur-sm sticky top-0 z-10 border-b">
           <div className="mx-auto max-w-7xl flex items-center gap-2">
             <Compass className="text-primary h-8 w-8" />
-            <h1 className="text-xl sm:text-2xl font-bold text-primary-foreground font-headline tracking-tight">KampusNavigator</h1>
+            <h1 className="text-xl sm:text-2xl font-bold text-foreground font-headline tracking-tight">Ruang Bakat</h1>
           </div>
         </header>
         <main className="flex-1">
