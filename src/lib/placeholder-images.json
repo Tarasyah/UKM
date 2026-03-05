@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "landing-hero",
+      "description": "A vibrant group of university students collaborating and having fun on a sunny campus.",
+      "imageUrl": "https://picsum.photos/seed/101/1200/800",
+      "imageHint": "students campus"
+    },
+    {
+      "id": "org-bem-dpm",
+      "description": "Students in a formal meeting, discussing and planning.",
+      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "imageHint": "student meeting"
+    },
+    {
+      "id": "org-pencinta-alam",
+      "description": "A group of hikers on a mountain summit with a beautiful view.",
+      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "imageHint": "mountain hiking"
+    },
+    {
+      "id": "org-futsal",
+      "description": "Action shot of a fast-paced futsal game indoors.",
+      "imageUrl": "https://picsum.photos/seed/104/600/400",
+      "imageHint": "futsal game"
+    },
+    {
+      "id": "org-kesenian",
+      "description": "A stage with musical instruments and colorful lights.",
+      "imageUrl": "https://picsum.photos/seed/105/600/400",
+      "imageHint": "art performance"
+    },
+    {
+      "id": "org-rohis",
+      "description": "People sitting in a circle, reading and discussing in a calm, spiritual setting.",
+      "imageUrl": "https://picsum.photos/seed/106/600/400",
+      "imageHint": "community prayer"
+    },
+    {
+      "id": "org-rokris",
+      "description": "A group of young people singing together with joy.",
+      "imageUrl": "https://picsum.photos/seed/107/600/400",
+      "imageHint": "choir singing"
+    }
+  ]
 }
